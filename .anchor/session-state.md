@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-31 16:45:06_  ·  branch: `claude/vibrant-cori-z19ih0`
+_Updated: 2026-12-31 16:45:56_  ·  branch: `claude/vibrant-cori-z19ih0`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 16 ++--------------
+ 1 file changed, 2 insertions(+), 14 deletions(-)
 ```
 
 ## Recent commits
 ```
+0709161 Aggiunge lo stato di sessione salvato in automatico
 3c50cf0 Ronda pilota 2026-07-21: primo rapporto di taratura
 c483d1b Costruisce la struttura della Ronda WCC
 ```
